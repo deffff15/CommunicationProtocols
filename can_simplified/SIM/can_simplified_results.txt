@@ -1,0 +1,49 @@
+---------------- scoreboard ----------------
+cycles checked          : 480713
+errors                  : 110
+transmissions accepted  : 134
+start_i lost (not idle) : 42
+start_i ignored (busy)  : 1
+single frames           : 81
+  node A -> node B      : 62
+  node B -> node A      : 19
+arbitration frames      : 22
+frames with equal ids   : 0
+frames without sender   : 7
+frames received correctly   : 2
+tx_done_o correct           : 0
+arb_lost_o correct          : 22
+busy != 36 bit times    : 103 (last 3500, nominal 3600)
+resets mid-frame        : 6
+resets while idle       : 5
+arbitration decided at id bit 10: 9
+arbitration decided at id bit 9: 3
+arbitration decided at id bit 8: 1
+arbitration decided at id bit 7: 3
+arbitration decided at id bit 6: 1
+arbitration decided at id bit 5: 1
+arbitration decided at id bit 4: 0
+arbitration decided at id bit 3: 1
+arbitration decided at id bit 2: 0
+arbitration decided at id bit 1: 1
+arbitration decided at id bit 0: 2
+id bit 0 sent: ones 89, zeros 45
+id bit 1 sent: ones 29, zeros 105
+id bit 2 sent: ones 83, zeros 51
+id bit 3 sent: ones 33, zeros 101
+id bit 4 sent: ones 69, zeros 65
+id bit 5 sent: ones 60, zeros 74
+id bit 6 sent: ones 67, zeros 67
+id bit 7 sent: ones 69, zeros 65
+id bit 8 sent: ones 58, zeros 76
+id bit 9 sent: ones 66, zeros 68
+id bit 10 sent: ones 30, zeros 104
+data bit 0 sent: ones 67, zeros 67
+data bit 1 sent: ones 53, zeros 81
+data bit 2 sent: ones 73, zeros 61
+data bit 3 sent: ones 62, zeros 72
+data bit 4 sent: ones 78, zeros 56
+data bit 5 sent: ones 61, zeros 73
+data bit 6 sent: ones 67, zeros 67
+data bit 7 sent: ones 46, zeros 88
+--------------------------------------------
